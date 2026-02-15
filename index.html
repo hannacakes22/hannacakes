@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Happy Valentine's Day Hanna ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<<audio id="bgMusic" autoplay loop>
+    <source src="music.mp3" type="audio/mp3">
+</audio>
+
+
+
+<div class="flowers"></div>
+<div class="hearts"></div>
+
+<div class="card">
+    <img src="mom.jpg" alt="My Mom" class="mom-photo">
+    <h1> Belated Happy Valentine's Day, Hanna 🌹</h1>
+    <p>
+        Greetings from nashoi wala jud ta nadayon og burgos gahapon ba hahahaha 
+    </p>
+</div>
+
+<script>
+    // Floating Hearts
+    function createHeart() {
+        const heart = document.createElement("div");
+        heart.classList.add("heart");
+        heart.innerHTML = "❤";
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.animationDuration = Math.random() * 3 + 3 + "s";
+        document.querySelector(".hearts").appendChild(heart);
+
+        setTimeout(() => {
+            heart.remove();
+        }, 6000);
+    }
+
+    setInterval(createHeart, 400);
+
+    // Falling Flowers
+    function createFlower() {
+        const flower = document.createElement("div");
+        flower.classList.add("flower");
+        flower.innerHTML = "🌸";
+        flower.style.left = Math.random() * 100 + "vw";
+        flower.style.animationDuration = Math.random() * 5 + 5 + "s";
+        document.querySelector(".flowers").appendChild(flower);
+
+        setTimeout(() => {
+            flower.remove();
+        }, 10000);
+    }
+
+    setInterval(createFlower, 800);
+</script>
+
+</body>
+</html>
